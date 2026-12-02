@@ -32,6 +32,40 @@
 <td valign="top">
 <ul>
 <li>
+<a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank">asd-ste100-skill</a>&nbsp;<a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank"><img src="https://img.shields.io/github/stars/danyuchn/asd-ste100-skill?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/mattpocock/skills" title="Skills for Real Engineers. Straight from my .agents directory." target="_blank">skills</a>&nbsp;<a href="https://github.com/mattpocock/skills" title="Skills for Real Engineers. Straight from my .agents directory." target="_blank"><img src="https://img.shields.io/github/stars/mattpocock/skills?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/addyosmani/agent-skills" title="Production-grade engineering skills for AI coding agents." target="_blank">agent-skills</a>&nbsp;<a href="https://github.com/addyosmani/agent-skills" title="Production-grade engineering skills for AI coding agents." target="_blank"><img src="https://img.shields.io/github/stars/addyosmani/agent-skills?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/tinyhumansai/openscion" title="OpenScion is an open-source, server-centric source control system for very large monorepos where most clients are AI agents and CI jobs rather than people on laptops. Based on Anthropic's Scion" target="_blank">openscion</a>&nbsp;<a href="https://github.com/tinyhumansai/openscion" title="OpenScion is an open-source, server-centric source control system for very large monorepos where most clients are AI agents and CI jobs rather than people on laptops. Based on Anthropic's Scion" target="_blank"><img src="https://img.shields.io/github/stars/tinyhumansai/openscion?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/shaongitbd/doory" title="Open source canva alternative" target="_blank">doory</a>&nbsp;<a href="https://github.com/shaongitbd/doory" title="Open source canva alternative" target="_blank"><img src="https://img.shields.io/github/stars/shaongitbd/doory?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/storytold/photocraft" title="PhotoCraft: An open-source photo editor written from scratch in pure Rust" target="_blank">photocraft</a>&nbsp;<a href="https://github.com/storytold/photocraft" title="PhotoCraft: An open-source photo editor written from scratch in pure Rust" target="_blank"><img src="https://img.shields.io/github/stars/storytold/photocraft?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/troychaplin/block-finder" title="Adds a dashboard that select list of active Gutenberg blocks on a site and returns a list of pages, post and other post types where that block is being used." target="_blank">block-finder</a>&nbsp;<a href="https://github.com/troychaplin/block-finder" title="Adds a dashboard that select list of active Gutenberg blocks on a site and returns a list of pages, post and other post types where that block is being used." target="_blank"><img src="https://img.shields.io/github/stars/troychaplin/block-finder?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/K-Dense-AI/scientific-agent-skills" title="Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard." target="_blank">scientific-agent-skills</a>&nbsp;<a href="https://github.com/K-Dense-AI/scientific-agent-skills" title="Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard." target="_blank"><img src="https://img.shields.io/github/stars/K-Dense-AI/scientific-agent-skills?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/openai/codex" title="Lightweight coding agent that runs in your terminal" target="_blank">codex</a>&nbsp;<a href="https://github.com/openai/codex" title="Lightweight coding agent that runs in your terminal" target="_blank"><img src="https://img.shields.io/github/stars/openai/codex?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/epfl-si/wp-controller" title="null" target="_blank">wp-controller</a>&nbsp;<a href="https://github.com/epfl-si/wp-controller" title="null" target="_blank"><img src="https://img.shields.io/github/stars/epfl-si/wp-controller?style=social" alt="GitHub"></a>
+</li>
+</ul>
+<img width="450" height="1" /></td>
+<td valign="top">
+<ul>
+<li>
 <a href="https://github.com/project-robius/robrix" title="Robrix: a powerful multi-platform Matrix chat client written in Rust, using the Makepad UI toolkit and Robius platform abstractions" target="_blank">robrix</a>&nbsp;<a href="https://github.com/project-robius/robrix" title="Robrix: a powerful multi-platform Matrix chat client written in Rust, using the Makepad UI toolkit and Robius platform abstractions" target="_blank"><img src="https://img.shields.io/github/stars/project-robius/robrix?style=social" alt="GitHub"></a>
 </li>
 <li>
@@ -63,45 +97,46 @@
 </li>
 </ul>
 <img width="450" height="1" /></td>
-<td valign="top">
-<ul>
-<li>
-<a href="https://github.com/mattpocock/skills" title="Skills for Real Engineers. Straight from my .agents directory." target="_blank">skills</a>&nbsp;<a href="https://github.com/mattpocock/skills" title="Skills for Real Engineers. Straight from my .agents directory." target="_blank"><img src="https://img.shields.io/github/stars/mattpocock/skills?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/addyosmani/agent-skills" title="Production-grade engineering skills for AI coding agents." target="_blank">agent-skills</a>&nbsp;<a href="https://github.com/addyosmani/agent-skills" title="Production-grade engineering skills for AI coding agents." target="_blank"><img src="https://img.shields.io/github/stars/addyosmani/agent-skills?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/tinyhumansai/openscion" title="OpenScion is an open-source, server-centric source control system for very large monorepos where most clients are AI agents and CI jobs rather than people on laptops. Based on Anthropic's Scion" target="_blank">openscion</a>&nbsp;<a href="https://github.com/tinyhumansai/openscion" title="OpenScion is an open-source, server-centric source control system for very large monorepos where most clients are AI agents and CI jobs rather than people on laptops. Based on Anthropic's Scion" target="_blank"><img src="https://img.shields.io/github/stars/tinyhumansai/openscion?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/shaongitbd/doory" title="Open source canva alternative" target="_blank">doory</a>&nbsp;<a href="https://github.com/shaongitbd/doory" title="Open source canva alternative" target="_blank"><img src="https://img.shields.io/github/stars/shaongitbd/doory?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/storytold/photocraft" title="PhotoCraft: An open-source photo editor written from scratch in pure Rust" target="_blank">photocraft</a>&nbsp;<a href="https://github.com/storytold/photocraft" title="PhotoCraft: An open-source photo editor written from scratch in pure Rust" target="_blank"><img src="https://img.shields.io/github/stars/storytold/photocraft?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/troychaplin/block-finder" title="Adds a dashboard that select list of active Gutenberg blocks on a site and returns a list of pages, post and other post types where that block is being used." target="_blank">block-finder</a>&nbsp;<a href="https://github.com/troychaplin/block-finder" title="Adds a dashboard that select list of active Gutenberg blocks on a site and returns a list of pages, post and other post types where that block is being used." target="_blank"><img src="https://img.shields.io/github/stars/troychaplin/block-finder?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/K-Dense-AI/scientific-agent-skills" title="Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard." target="_blank">scientific-agent-skills</a>&nbsp;<a href="https://github.com/K-Dense-AI/scientific-agent-skills" title="Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard." target="_blank"><img src="https://img.shields.io/github/stars/K-Dense-AI/scientific-agent-skills?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/openai/codex" title="Lightweight coding agent that runs in your terminal" target="_blank">codex</a>&nbsp;<a href="https://github.com/openai/codex" title="Lightweight coding agent that runs in your terminal" target="_blank"><img src="https://img.shields.io/github/stars/openai/codex?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/epfl-si/wp-controller" title="null" target="_blank">wp-controller</a>&nbsp;<a href="https://github.com/epfl-si/wp-controller" title="null" target="_blank"><img src="https://img.shields.io/github/stars/epfl-si/wp-controller?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/kuvasz-uptime/kuvasz" title="Kuvasz (pronounce as [ˈkuvɒs]) is an open-source uptime and SSL monitoring service, with multiple notification channels, status pages, IAC support via YAML, Prometheus integration, a complete REST API and many more!" target="_blank">kuvasz</a>&nbsp;<a href="https://github.com/kuvasz-uptime/kuvasz" title="Kuvasz (pronounce as [ˈkuvɒs]) is an open-source uptime and SSL monitoring service, with multiple notification channels, status pages, IAC support via YAML, Prometheus integration, a complete REST API and many more!" target="_blank"><img src="https://img.shields.io/github/stars/kuvasz-uptime/kuvasz?style=social" alt="GitHub"></a>
-</li>
-</ul>
-<img width="450" height="1" /></td>
 </tr>
 <tr>
 <td colspan="2" align="center"><h4>My last commits</h4></td>
 </tr>
 <tr>
+        <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/sidoc.ops/commits/693efba64d571cb1681c08151fc27ca18835138b" title="2026-12-01T19:24:12.000+01:00" target="_blank">693efba6</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/sidoc.ops" title="null">/sidoc.ops</a></strong></div>
+          <pre>[bump] Version to 2.2.1
+
+Release the fix that reads all EPFL group members, so the sync
+CronJob stops failing on sidoc-access. Merging to main builds and
+pushes quay-its.epfl.ch/svc1755/sync:2.2.1.</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/sidoc.ops/commits/7b83e7c78c10f806ce9839338229dfb6f04b7899" title="2026-12-01T19:18:48.000+01:00" target="_blank">7b83e7c7</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/sidoc.ops" title="null">/sidoc.ops</a></strong></div>
+          <pre>[fix] Keep the last 5 failed sync jobs
+
+With a limit of 1, only the most recent failed job was kept, so the
+history of failures was lost after one hour. Keeping 5 shows whether
+a failure is new or repeated across runs.</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/sidoc.ops/commits/f0f32537696dff189b33e1520b766fbd4d3c4812" title="2026-12-01T19:18:47.000+01:00" target="_blank">f0f32537</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/sidoc.ops" title="null">/sidoc.ops</a></strong></div>
+          <pre>[fix] Read all EPFL group members in the sync
+
+The EPFL API returns 100 members per page by default. Since
+sidoc-access went past 100 members (171 now), the access step saw
+the others as missing, tried to add them again, and the API rejected
+the whole request with 400 "Déjà membre". Every run has exited with
+code 1 since 2026-11-25, and no new authorization holder was added
+to sidoc-access.
+
+Ask for one large page (pagesize=5000), and fail if a group reaches
+that size, so the list is never cut short without an error. This
+also covers the admins step, which reads OUTLINE_ADMIN_GROUP the
+same way.</pre>
+        </td>
+        </tr><tr>
         <td colspan="2">
           <div><strong><a href="https://api.github.com/repos/ponsfrilus/yakazu/commits/e1689128a85a5a32ff33e0544d776a62b4d9a6b7" title="2026-11-23T13:42:06.000+01:00" target="_blank">e1689128</a><a href="https://github.com/ponsfrilus">@ponsfrilus</a><a href="https://github.com/ponsfrilus/yakazu" title="Yakazu generator">/yakazu</a></strong></div>
           <pre>[doc] Add the project brief and gitignore
@@ -187,101 +222,11 @@ the broken link to the removed Dockerfile.
 Refs:
 - https://docs.joinmastodon.org/admin/config/#prometheus</pre>
         </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/13a6fc5832d7a24444959f39ae930a6205ca4ab5" title="2026-11-03T18:51:53.000+01:00" target="_blank">13a6fc58</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[bump] Mastodon to version 4.7.5
-
-Security release, from the upstream changelog:
-- Fix password authentication bypass for inactive accounts
-  (GHSA-3xjw-gv43-3w62);
-- Fix DoS through JSON-LD compaction (GHSA-cf49-73r7-rxj6);
-- Fix `Forwarded` header taking precedence over `X-Forwarded-For`
-  (GHSA-qp4r-p842-mw5c);
-- Update dependencies to address security advisories in addressable,
-  loofah, rack and rails-html-sanitizer.
-
-It also changes invites use counts to not decrease if an invited user
-deletes their account.
-
-Upgrading from 4.7.4 with Docker only requires restarting all Mastodon
-processes, no database migration is needed.
-
-Only vars/versions.yml is bumped, docker/mastodon-web/Dockerfile having
-been removed in the previous commit.
-
-Refs:
-- https://github.com/mastodon/mastodon/releases/tag/v4.7.5</pre>
-        </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/2071093d11b272faba4faa9f748e1f28c6f537b9" title="2026-11-03T18:51:45.000+01:00" target="_blank">2071093d</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[refactor] Deploy adhoc.rb from the mastodon role
-
-The mastodon-prometheus-exporter container used to mount the ad hoc
-collector from the mastodon.ops clone on the target
-({{ mastodon_web_build_dir }}/docker/mastodon-web/monitoring/adhoc.rb).
-
-The collector now lives in roles/mastodon/templates/adhoc.rb (with a
-TODO list of the metrics to come) and
-roles/mastodon/tasks/monitoring.yml:
-- creates {{ mastodon_monitoring_dir }} (/srv/mastodon/monitoring);
-- templates adhoc.rb into it;
-- mounts it at the same path in the container
-  (/mastodon/monitoring/adhoc.rb), so the exporter command is unchanged;
-- restarts the container when adhoc.rb changes, as prometheus_exporter
-  only loads it at startup and a single file bind mount keeps pointing
-  to the replaced inode.
-
-The rest of docker/mastodon-web is removed. The image build has been
-disabled since ad5ee8d and the containers run the upstream
-ghcr.io/mastodon/mastodon image, which ships the same instrumentation
-(enabled by the MASTODON_PROMETHEUS_EXPORTER_* variables already set
-in roles/mastodon/vars/mastodon-vars.yml):
-- Dockerfile `bundle install`: prometheus_exporter is in the upstream
-  Gemfile;
-- config/initializers/prometheus_exporter.rb: upstream
-  config/initializers/prometheus_exporter.rb;
-- config/initializers/sidekiq_monitoring.rb: upstream
-  config/initializers/sidekiq.rb;
-- config/puma_prometheus.rb: upstream config/puma.rb.
-
-The task pre-creating {{ mastodon_web_build_dir }}/docker/mastodon-web
-is commented out accordingly.
-
-Refs:
-- https://docs.joinmastodon.org/admin/config/#prometheus
-- https://github.com/discourse/prometheus_exporter?tab=readme-ov-file#global-metrics-in-a-custom-type-collector
-- https://github.com/mastodon/mastodon/blob/v4.7.5/config/initializers/prometheus_exporter.rb</pre>
-        </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/5c62e30510180307de17fe1be5bd79136912ce59" title="2026-11-03T18:51:29.000+01:00" target="_blank">5c62e305</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[fix] Clone mastodon.ops over SSH
-
-The epfl-si/mastodon.ops repository is private: the anonymous HTTPS
-clone done by the "Clone mastodon.ops to build Docker images out of
-it" task in roles/mastodon/tasks/web.yml fails on the target.
-
-Clone it over SSH (git@github.com:epfl-si/mastodon.ops.git) instead:
-- `accept_newhostkey: true` adds github.com to the target's
-  known_hosts on the first run instead of failing on the host key
-  verification;
-- `ssh_extra_args = -o ForwardAgent=yes` in ansible.cfg forwards the
-  operator's SSH agent to the target, so that it can authenticate to
-  GitHub without storing a deploy key on the server.
-
-The former HTTPS task is kept commented out for reference.
-
-Refs:
-- https://docs.ansible.com/ansible/latest/collections/ansible/builtin/git_module.html
-- https://docs.github.com/en/authentication/connecting-to-github-with-ssh/using-ssh-agent-forwarding</pre>
-        </td>
         </tr><tfoot>
 <tr>
 <td colspan="2" align="right">
 <img width="900" height="1" />
-<small>⏰ Updated on Tue, 01 Dec 2026 04:10:53 GMT</small>
+<small>⏰ Updated on Wed, 02 Dec 2026 11:58:05 GMT</small>
 </td>
 </tr>
 </tfoot>
