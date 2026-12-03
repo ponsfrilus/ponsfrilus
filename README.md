@@ -103,6 +103,11 @@
 </tr>
 <tr>
         <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/094e20746a34af249cdece43f95b29537aa0e45a" title="2026-12-02T18:25:22.000+01:00" target="_blank">094e2074</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[bump] to version v4.7.7</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
           <div><strong><a href="https://api.github.com/repos/epfl-si/sidoc.ops/commits/693efba64d571cb1681c08151fc27ca18835138b" title="2026-12-01T19:24:12.000+01:00" target="_blank">693efba6</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/sidoc.ops" title="null">/sidoc.ops</a></strong></div>
           <pre>[bump] Version to 2.2.1
 
@@ -172,11 +177,6 @@ dependencies and local environment files are never committed.</pre>
         </td>
         </tr><tr>
         <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/external-noc/commits/d1751c54e6d66e6df2b89a0933785b465a83b1f3" title="2026-11-16T15:43:49.000+01:00" target="_blank">d1751c54</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/external-noc" title="External Network Operations Center for EPFL SI ISAS-FSD">/external-noc</a></strong></div>
-          <pre>[feature] Allow iframization</pre>
-        </td>
-        </tr><tr>
-        <td colspan="2">
           <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/3c591cbd2e8ce608fe475f789acda0fecbf70fd0" title="2026-11-03T18:57:29.000+01:00" target="_blank">3c591cbd</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
           <pre>[unfeature] Stop cloning mastodon.ops on the target
 
@@ -226,7 +226,7 @@ Refs:
 <tr>
 <td colspan="2" align="right">
 <img width="900" height="1" />
-<small>⏰ Updated on Wed, 02 Dec 2026 11:58:05 GMT</small>
+<small>⏰ Updated on Thu, 03 Dec 2026 16:03:17 GMT</small>
 </td>
 </tr>
 </tfoot>
