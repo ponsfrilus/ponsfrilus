@@ -103,6 +103,46 @@
 </tr>
 <tr>
         <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/0c852a3812d6c89877787a4e0e007aed169b68bc" title="2026-12-03T17:57:25.000+01:00" target="_blank">0c852a38</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[feature] Compute adhoc metrics in background, add more
+
+Compute the ad hoc metrics every 5 minutes in a background thread, so
+a slow query cannot make /metrics time out (which also drops the web
+and Sidekiq metrics). Add metrics on users by state, sign-ins, active
+users, known instances, statuses by visibility, polls, hashtags, media
+size, reports, unavailable and blocked domains, remote follows, and
+the time of the last refresh.</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/24af4745f87ad018b64b11cae11bb58ec2adf3e7" title="2026-12-02T19:02:48.000+01:00" target="_blank">24af4745</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[fix] Prometheus exporter: raise the metrics timeout to 8s
+
+In production, ruby_mastodon_user_count was missing, as were all the
+other metrics served by the mastodon-prometheus-exporter container.
+Each request to /metrics logged "Generating Prometheus metrics text
+timed out", and ruby_collector_working was 0.
+
+By default, prometheus_exporter stops generating the metrics after 2
+seconds. In production, the first run of the ad hoc collector
+(adhoc.rb) in a new process takes about 2.6s (database connection,
+schema loading, cold PostgreSQL cache). A warm run takes about 0.04s.
+The first run was stopped at 2s, so it seems that the warm-up never
+completed. Each following request (Prometheus every 15s, the Docker
+healthcheck every 30s) timed out too. On test, the first run finishes
+in less than 2s, so the problem did not occur there.
+
+Set --timeout to 8s, which is less than the 10s Prometheus
+scrape_timeout.
+
+Measured in production:
+- collector run in a new process: 2.58s, then 0.04s;
+- timeouts in the logs: 60 in 10 minutes before the change, 0 after;
+- after the change: ruby_collector_working 1,
+  ruby_mastodon_user_count 775.</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
           <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/094e20746a34af249cdece43f95b29537aa0e45a" title="2026-12-02T18:25:22.000+01:00" target="_blank">094e2074</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
           <pre>[bump] to version v4.7.7</pre>
         </td>
@@ -175,58 +215,11 @@ dependencies and local environment files are never committed.</pre>
           <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/df0b7112fb9ef2a8ef69cb0601f8c61ac5772ec6" title="2026-11-22T22:21:30.000+01:00" target="_blank">df0b7112</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
           <pre>[fix] pgdump</pre>
         </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/3c591cbd2e8ce608fe475f789acda0fecbf70fd0" title="2026-11-03T18:57:29.000+01:00" target="_blank">3c591cbd</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[unfeature] Stop cloning mastodon.ops on the target
-
-roles/mastodon/tasks/web.yml cloned this repository into
-{{ mastodon_web_build_dir }} (/srv/mastodon/build/web) so that the
-target could build a custom Mastodon image from docker/mastodon-web.
-
-Nothing uses the clone anymore: the image build has been disabled since
-ad5ee8d, the containers run the official Mastodon images, and since
-2071093 docker/ is removed and adhoc.rb is deployed from the mastodon
-role.
-
-Removed:
-- the "Mastodon build directory" and "Clone mastodon.ops to build Docker
-  images out of it" tasks;
-- the commented out tasks referring to the build directory (HTTPS
-  clone, docker/mastodon-web directory, image build);
-- the `mastodon_web_build_dir` variable.
-
-The existing /srv/mastodon/build directory is left untouched on the
-servers and can be removed manually. `ForwardAgent=yes`, introduced in
-5c62e30 for the SSH clone, is kept in ansible.cfg.</pre>
-        </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/e93edc6020b3d1599f9b312c624555eaab939bcc" title="2026-11-03T18:57:07.000+01:00" target="_blank">e93edc60</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[doc] Update the Mastodon upgrade note
-
-The README note explained that, because of the metrics instrumentation,
-upgrading Mastodon required pushing docker/mastodon-web/Dockerfile with
-the new version so that the target could clone and build it.
-
-Since 2071093, docker/ is gone: the official Mastodon images are used as
-they are, with the built-in Prometheus instrumentation enabled by the
-MASTODON_PROMETHEUS_EXPORTER_* variables, and the custom metrics
-collector deployed by Ansible from roles/mastodon/templates/adhoc.rb.
-Upgrading now only requires changing `mastodon_version` in
-vars/versions.yml.
-
-The links of the note are now reference-style links, which also fixes
-the broken link to the removed Dockerfile.
-
-Refs:
-- https://docs.joinmastodon.org/admin/config/#prometheus</pre>
-        </td>
         </tr><tfoot>
 <tr>
 <td colspan="2" align="right">
 <img width="900" height="1" />
-<small>⏰ Updated on Thu, 03 Dec 2026 16:03:17 GMT</small>
+<small>⏰ Updated on Fri, 04 Dec 2026 21:37:49 GMT</small>
 </td>
 </tr>
 </tfoot>
