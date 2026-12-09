@@ -32,6 +32,40 @@
 <td valign="top">
 <ul>
 <li>
+<a href="https://github.com/social-web-foundation/tags.pub" title="Global hashtag server" target="_blank">tags.pub</a>&nbsp;<a href="https://github.com/social-web-foundation/tags.pub" title="Global hashtag server" target="_blank"><img src="https://img.shields.io/github/stars/social-web-foundation/tags.pub?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/project-robius/robrix" title="Robrix: a powerful multi-platform Matrix chat client written in Rust, using the Makepad UI toolkit and Robius platform abstractions" target="_blank">robrix</a>&nbsp;<a href="https://github.com/project-robius/robrix" title="Robrix: a powerful multi-platform Matrix chat client written in Rust, using the Makepad UI toolkit and Robius platform abstractions" target="_blank"><img src="https://img.shields.io/github/stars/project-robius/robrix?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/HolyArrs/HolyArrs" title="One self-hosted app for your shows, movies and music." target="_blank">HolyArrs</a>&nbsp;<a href="https://github.com/HolyArrs/HolyArrs" title="One self-hosted app for your shows, movies and music." target="_blank"><img src="https://img.shields.io/github/stars/HolyArrs/HolyArrs?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/affaan-m/ECC" title="The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond." target="_blank">ECC</a>&nbsp;<a href="https://github.com/affaan-m/ECC" title="The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond." target="_blank"><img src="https://img.shields.io/github/stars/affaan-m/ECC?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/TecharoHQ/anubis" title="Weighs the soul of incoming HTTP requests to stop AI crawlers" target="_blank">anubis</a>&nbsp;<a href="https://github.com/TecharoHQ/anubis" title="Weighs the soul of incoming HTTP requests to stop AI crawlers" target="_blank"><img src="https://img.shields.io/github/stars/TecharoHQ/anubis?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/storytold/pdfcraft" title="PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust" target="_blank">pdfcraft</a>&nbsp;<a href="https://github.com/storytold/pdfcraft" title="PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust" target="_blank"><img src="https://img.shields.io/github/stars/storytold/pdfcraft?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/JustVugg/colibri" title="A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own." target="_blank">colibri</a>&nbsp;<a href="https://github.com/JustVugg/colibri" title="A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own." target="_blank"><img src="https://img.shields.io/github/stars/JustVugg/colibri?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/bradAGI/awesome-cli-coding-agents" title="Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. " target="_blank">awesome-cli-coding-agents</a>&nbsp;<a href="https://github.com/bradAGI/awesome-cli-coding-agents" title="Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. " target="_blank"><img src="https://img.shields.io/github/stars/bradAGI/awesome-cli-coding-agents?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/anthropics/skills" title="Public repository for Agent Skills" target="_blank">skills</a>&nbsp;<a href="https://github.com/anthropics/skills" title="Public repository for Agent Skills" target="_blank"><img src="https://img.shields.io/github/stars/anthropics/skills?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/chattocorp/chatto" title="A fully-featured team and group chat application that you can easily selfhost." target="_blank">chatto</a>&nbsp;<a href="https://github.com/chattocorp/chatto" title="A fully-featured team and group chat application that you can easily selfhost." target="_blank"><img src="https://img.shields.io/github/stars/chattocorp/chatto?style=social" alt="GitHub"></a>
+</li>
+</ul>
+<img width="450" height="1" /></td>
+<td valign="top">
+<ul>
+<li>
 <a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank">asd-ste100-skill</a>&nbsp;<a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank"><img src="https://img.shields.io/github/stars/danyuchn/asd-ste100-skill?style=social" alt="GitHub"></a>
 </li>
 <li>
@@ -63,45 +97,33 @@
 </li>
 </ul>
 <img width="450" height="1" /></td>
-<td valign="top">
-<ul>
-<li>
-<a href="https://github.com/project-robius/robrix" title="Robrix: a powerful multi-platform Matrix chat client written in Rust, using the Makepad UI toolkit and Robius platform abstractions" target="_blank">robrix</a>&nbsp;<a href="https://github.com/project-robius/robrix" title="Robrix: a powerful multi-platform Matrix chat client written in Rust, using the Makepad UI toolkit and Robius platform abstractions" target="_blank"><img src="https://img.shields.io/github/stars/project-robius/robrix?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/HolyArrs/HolyArrs" title="One self-hosted app for your shows, movies and music." target="_blank">HolyArrs</a>&nbsp;<a href="https://github.com/HolyArrs/HolyArrs" title="One self-hosted app for your shows, movies and music." target="_blank"><img src="https://img.shields.io/github/stars/HolyArrs/HolyArrs?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/affaan-m/ECC" title="The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond." target="_blank">ECC</a>&nbsp;<a href="https://github.com/affaan-m/ECC" title="The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond." target="_blank"><img src="https://img.shields.io/github/stars/affaan-m/ECC?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/TecharoHQ/anubis" title="Weighs the soul of incoming HTTP requests to stop AI crawlers" target="_blank">anubis</a>&nbsp;<a href="https://github.com/TecharoHQ/anubis" title="Weighs the soul of incoming HTTP requests to stop AI crawlers" target="_blank"><img src="https://img.shields.io/github/stars/TecharoHQ/anubis?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/storytold/pdfcraft" title="PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust" target="_blank">pdfcraft</a>&nbsp;<a href="https://github.com/storytold/pdfcraft" title="PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust" target="_blank"><img src="https://img.shields.io/github/stars/storytold/pdfcraft?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/JustVugg/colibri" title="A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own." target="_blank">colibri</a>&nbsp;<a href="https://github.com/JustVugg/colibri" title="A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own." target="_blank"><img src="https://img.shields.io/github/stars/JustVugg/colibri?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/bradAGI/awesome-cli-coding-agents" title="Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. " target="_blank">awesome-cli-coding-agents</a>&nbsp;<a href="https://github.com/bradAGI/awesome-cli-coding-agents" title="Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. " target="_blank"><img src="https://img.shields.io/github/stars/bradAGI/awesome-cli-coding-agents?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/anthropics/skills" title="Public repository for Agent Skills" target="_blank">skills</a>&nbsp;<a href="https://github.com/anthropics/skills" title="Public repository for Agent Skills" target="_blank"><img src="https://img.shields.io/github/stars/anthropics/skills?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/chattocorp/chatto" title="A fully-featured team and group chat application that you can easily selfhost." target="_blank">chatto</a>&nbsp;<a href="https://github.com/chattocorp/chatto" title="A fully-featured team and group chat application that you can easily selfhost." target="_blank"><img src="https://img.shields.io/github/stars/chattocorp/chatto?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/Trystan-SA/product-engineer-skills" title="Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and read A/B tests. For Claude Code, Codex and any SKILL.md agent." target="_blank">product-engineer-skills</a>&nbsp;<a href="https://github.com/Trystan-SA/product-engineer-skills" title="Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and read A/B tests. For Claude Code, Codex and any SKILL.md agent." target="_blank"><img src="https://img.shields.io/github/stars/Trystan-SA/product-engineer-skills?style=social" alt="GitHub"></a>
-</li>
-</ul>
-<img width="450" height="1" /></td>
 </tr>
 <tr>
 <td colspan="2" align="center"><h4>My last commits</h4></td>
 </tr>
 <tr>
+        <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/runner-as-a-service/commits/05b659bfb468bf3a441df13b9312a28f394915ec" title="2026-12-08T12:31:41.000+01:00" target="_blank">05b659bf</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/runner-as-a-service" title="null">/runner-as-a-service</a></strong></div>
+          <pre>[doc] Document the monitoring and the NOC changes
+
+ops/noc/README.md lists what external-noc needs to receive the
+metrics: the remote write receiver, a user for the VM, and the RaaS
+dashboard of Grafana (ops/noc/RaaS.json). The READMEs document the noc
+key of secrets.yml.</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/runner-as-a-service/commits/b02f312d501f3d6f456bc6ee68b4c8c9fec477fc" title="2026-12-08T12:31:40.000+01:00" target="_blank">b02f312d</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/runner-as-a-service" title="null">/runner-as-a-service</a></strong></div>
+          <pre>[feature] Push the metrics of the VM to the NOC
+
+The NOC cannot reach the VM, which is on a private network. A
+Prometheus agent scrapes node-exporter, gitlab-runner and a count of
+the runners on the loopback of the VM, then pushes them to the NOC
+Prometheus by remote write, with basic auth.
+
+On only when secrets.yml has noc.url, with its username and password.</pre>
+        </td>
+        </tr><tr>
         <td colspan="2">
           <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/0c852a3812d6c89877787a4e0e007aed169b68bc" title="2026-12-03T17:57:25.000+01:00" target="_blank">0c852a38</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
           <pre>[feature] Compute adhoc metrics in background, add more
@@ -205,21 +227,11 @@ dependencies and local environment files are never committed.</pre>
           <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/cc3eb4ac1d205e9e30d78adf10479561c5cbaf28" title="2026-11-22T22:41:41.000+01:00" target="_blank">cc3eb4ac</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
           <pre>[doc] Announcements</pre>
         </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/6ca09b1098bd23b34b7ac8e3a7d8ff9ef9023c9a" title="2026-11-22T22:22:08.000+01:00" target="_blank">6ca09b10</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[bump] to version v4.7.6</pre>
-        </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/df0b7112fb9ef2a8ef69cb0601f8c61ac5772ec6" title="2026-11-22T22:21:30.000+01:00" target="_blank">df0b7112</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[fix] pgdump</pre>
-        </td>
         </tr><tfoot>
 <tr>
 <td colspan="2" align="right">
 <img width="900" height="1" />
-<small>⏰ Updated on Tue, 08 Dec 2026 03:08:42 GMT</small>
+<small>⏰ Updated on Wed, 09 Dec 2026 00:17:29 GMT</small>
 </td>
 </tr>
 </tfoot>
