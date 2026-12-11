@@ -103,6 +103,23 @@
 </tr>
 <tr>
         <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/29b21f44a7b1114e3260844749963bbd7a4960a5" title="2026-12-11T00:27:31.000+01:00" target="_blank">29b21f44</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[doc] Announcements
+
+Add v4.7.7 (Dec 2) and v4.7.8 (Dec 11) upgrade announcements.</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/be3761d41c69c837c7686532597c6d9df97e6b48" title="2026-12-10T23:52:42.000+01:00" target="_blank">be3761d4</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[bump] To version v4.7.8
+
+Fixes open redirect (GHSA-38fc-4fgh-83hr) and quote policy
+permission bug. Docker upgrade needs only a restart.
+
+https://github.com/mastodon/mastodon/releases/tag/v4.7.8</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
           <div><strong><a href="https://api.github.com/repos/epfl-si/runner-as-a-service/commits/05b659bfb468bf3a441df13b9312a28f394915ec" title="2026-12-08T12:31:41.000+01:00" target="_blank">05b659bf</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/runner-as-a-service" title="null">/runner-as-a-service</a></strong></div>
           <pre>[doc] Document the monitoring and the NOC changes
 
@@ -203,35 +220,11 @@ that size, so the list is never cut short without an error. This
 also covers the admins step, which reads OUTLINE_ADMIN_GROUP the
 same way.</pre>
         </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/ponsfrilus/yakazu/commits/e1689128a85a5a32ff33e0544d776a62b4d9a6b7" title="2026-11-23T13:42:06.000+01:00" target="_blank">e1689128</a><a href="https://github.com/ponsfrilus">@ponsfrilus</a><a href="https://github.com/ponsfrilus/yakazu" title="Yakazu generator">/yakazu</a></strong></div>
-          <pre>[doc] Add the project brief and gitignore
-
-Record the owner's requests verbatim in brief.md so that every later
-change can be traced back to a requirement:
-
-- 2 grids per page, PDF output
-- prompt for the grid sizes (for example 5x5 up to 12x12)
-- solutions at the end of the PDF, 4 grids per page
-- grids spread from easy to extreme
-- prompt for the number of grids (default 64)
-
-The sources are the Innoludic Yakazu page and Yakazu Player.
-
-.gitignore is added before any other file so that generated PDFs,
-dependencies and local environment files are never committed.</pre>
-        </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/cc3eb4ac1d205e9e30d78adf10479561c5cbaf28" title="2026-11-22T22:41:41.000+01:00" target="_blank">cc3eb4ac</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[doc] Announcements</pre>
-        </td>
         </tr><tfoot>
 <tr>
 <td colspan="2" align="right">
 <img width="900" height="1" />
-<small>⏰ Updated on Thu, 10 Dec 2026 04:32:27 GMT</small>
+<small>⏰ Updated on Fri, 11 Dec 2026 06:46:25 GMT</small>
 </td>
 </tr>
 </tfoot>
