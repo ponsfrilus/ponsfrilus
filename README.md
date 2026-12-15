@@ -103,6 +103,16 @@
 </tr>
 <tr>
         <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-fsd/fsd.team/commits/28b706b23d82a72058e999fba27304ba8230c32b" title="2026-12-14T17:26:23.000+01:00" target="_blank">28b706b2</a><a href="https://github.com/epfl-fsd">@epfl-fsd</a><a href="https://github.com/epfl-fsd/fsd.team" title="null">/fsd.team</a></strong></div>
+          <pre>[add] DNS entry for social-test</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-fsd/fsd.team/commits/6c567d1617bf91a803efa4e7272fc65fd293c7cb" title="2026-12-14T17:25:52.000+01:00" target="_blank">6c567d16</a><a href="https://github.com/epfl-fsd">@epfl-fsd</a><a href="https://github.com/epfl-fsd/fsd.team" title="null">/fsd.team</a></strong></div>
+          <pre>[update] Ansible version to 14.6</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
           <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/29b21f44a7b1114e3260844749963bbd7a4960a5" title="2026-12-11T00:27:31.000+01:00" target="_blank">29b21f44</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
           <pre>[doc] Announcements
 
@@ -194,37 +204,11 @@ Release the fix that reads all EPFL group members, so the sync
 CronJob stops failing on sidoc-access. Merging to main builds and
 pushes quay-its.epfl.ch/svc1755/sync:2.2.1.</pre>
         </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/sidoc.ops/commits/7b83e7c78c10f806ce9839338229dfb6f04b7899" title="2026-12-01T19:18:48.000+01:00" target="_blank">7b83e7c7</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/sidoc.ops" title="null">/sidoc.ops</a></strong></div>
-          <pre>[fix] Keep the last 5 failed sync jobs
-
-With a limit of 1, only the most recent failed job was kept, so the
-history of failures was lost after one hour. Keeping 5 shows whether
-a failure is new or repeated across runs.</pre>
-        </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/sidoc.ops/commits/f0f32537696dff189b33e1520b766fbd4d3c4812" title="2026-12-01T19:18:47.000+01:00" target="_blank">f0f32537</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/sidoc.ops" title="null">/sidoc.ops</a></strong></div>
-          <pre>[fix] Read all EPFL group members in the sync
-
-The EPFL API returns 100 members per page by default. Since
-sidoc-access went past 100 members (171 now), the access step saw
-the others as missing, tried to add them again, and the API rejected
-the whole request with 400 "Déjà membre". Every run has exited with
-code 1 since 2026-11-25, and no new authorization holder was added
-to sidoc-access.
-
-Ask for one large page (pagesize=5000), and fail if a group reaches
-that size, so the list is never cut short without an error. This
-also covers the admins step, which reads OUTLINE_ADMIN_GROUP the
-same way.</pre>
-        </td>
         </tr><tfoot>
 <tr>
 <td colspan="2" align="right">
 <img width="900" height="1" />
-<small>⏰ Updated on Sat, 12 Dec 2026 06:44:21 GMT</small>
+<small>⏰ Updated on Tue, 15 Dec 2026 10:58:21 GMT</small>
 </td>
 </tr>
 </tfoot>
