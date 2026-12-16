@@ -103,6 +103,30 @@
 </tr>
 <tr>
         <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-fsd/fsd.team/commits/8f207236805d1f774772517cf82af2096085ddc2" title="2026-12-16T16:26:28.000+01:00" target="_blank">8f207236</a><a href="https://github.com/epfl-fsd">@epfl-fsd</a><a href="https://github.com/epfl-fsd/fsd.team" title="null">/fsd.team</a></strong></div>
+          <pre>[add] social.fsd.team to add the PTR record</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/d6ae4978976198ebcc12ba531bd8cb465db07497" title="2026-12-16T08:56:49.000+01:00" target="_blank">d6ae4978</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[bump] to version v4.7.9</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/ecbaa6cba7fb5931bcb8d17b8d490484a7fbc3e2" title="2026-12-16T08:53:37.000+01:00" target="_blank">ecbaa6cb</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[fix] epfl_si/traefik
+
+There's no default for external port.</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/0fc0eb6f442b956f0d3ebbed2abb2b1aedc93bb0" title="2026-12-16T08:52:54.000+01:00" target="_blank">0fc0eb6f</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[feature] Update Ansible
+
+And made some adjustement in some var for it.</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
           <div><strong><a href="https://api.github.com/repos/epfl-fsd/fsd.team/commits/28b706b23d82a72058e999fba27304ba8230c32b" title="2026-12-14T17:26:23.000+01:00" target="_blank">28b706b2</a><a href="https://github.com/epfl-fsd">@epfl-fsd</a><a href="https://github.com/epfl-fsd/fsd.team" title="null">/fsd.team</a></strong></div>
           <pre>[add] DNS entry for social-test</pre>
         </td>
@@ -150,65 +174,11 @@ Prometheus by remote write, with basic auth.
 
 On only when secrets.yml has noc.url, with its username and password.</pre>
         </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/0c852a3812d6c89877787a4e0e007aed169b68bc" title="2026-12-03T17:57:25.000+01:00" target="_blank">0c852a38</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[feature] Compute adhoc metrics in background, add more
-
-Compute the ad hoc metrics every 5 minutes in a background thread, so
-a slow query cannot make /metrics time out (which also drops the web
-and Sidekiq metrics). Add metrics on users by state, sign-ins, active
-users, known instances, statuses by visibility, polls, hashtags, media
-size, reports, unavailable and blocked domains, remote follows, and
-the time of the last refresh.</pre>
-        </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/24af4745f87ad018b64b11cae11bb58ec2adf3e7" title="2026-12-02T19:02:48.000+01:00" target="_blank">24af4745</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[fix] Prometheus exporter: raise the metrics timeout to 8s
-
-In production, ruby_mastodon_user_count was missing, as were all the
-other metrics served by the mastodon-prometheus-exporter container.
-Each request to /metrics logged "Generating Prometheus metrics text
-timed out", and ruby_collector_working was 0.
-
-By default, prometheus_exporter stops generating the metrics after 2
-seconds. In production, the first run of the ad hoc collector
-(adhoc.rb) in a new process takes about 2.6s (database connection,
-schema loading, cold PostgreSQL cache). A warm run takes about 0.04s.
-The first run was stopped at 2s, so it seems that the warm-up never
-completed. Each following request (Prometheus every 15s, the Docker
-healthcheck every 30s) timed out too. On test, the first run finishes
-in less than 2s, so the problem did not occur there.
-
-Set --timeout to 8s, which is less than the 10s Prometheus
-scrape_timeout.
-
-Measured in production:
-- collector run in a new process: 2.58s, then 0.04s;
-- timeouts in the logs: 60 in 10 minutes before the change, 0 after;
-- after the change: ruby_collector_working 1,
-  ruby_mastodon_user_count 775.</pre>
-        </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/094e20746a34af249cdece43f95b29537aa0e45a" title="2026-12-02T18:25:22.000+01:00" target="_blank">094e2074</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[bump] to version v4.7.7</pre>
-        </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/sidoc.ops/commits/693efba64d571cb1681c08151fc27ca18835138b" title="2026-12-01T19:24:12.000+01:00" target="_blank">693efba6</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/sidoc.ops" title="null">/sidoc.ops</a></strong></div>
-          <pre>[bump] Version to 2.2.1
-
-Release the fix that reads all EPFL group members, so the sync
-CronJob stops failing on sidoc-access. Merging to main builds and
-pushes quay-its.epfl.ch/svc1755/sync:2.2.1.</pre>
-        </td>
         </tr><tfoot>
 <tr>
 <td colspan="2" align="right">
 <img width="900" height="1" />
-<small>⏰ Updated on Wed, 16 Dec 2026 06:46:37 GMT</small>
+<small>⏰ Updated on Wed, 16 Dec 2026 21:54:54 GMT</small>
 </td>
 </tr>
 </tfoot>
