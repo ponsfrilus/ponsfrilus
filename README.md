@@ -90,7 +90,7 @@
 <a href="https://github.com/K-Dense-AI/scientific-agent-skills" title="Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard." target="_blank">scientific-agent-skills</a>&nbsp;<a href="https://github.com/K-Dense-AI/scientific-agent-skills" title="Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard." target="_blank"><img src="https://img.shields.io/github/stars/K-Dense-AI/scientific-agent-skills?style=social" alt="GitHub"></a>
 </li>
 <li>
-<a href="https://github.com/openai/codex" title="Lightweight coding agent that runs in your terminal" target="_blank">codex</a>&nbsp;<a href="https://github.com/openai/codex" title="Lightweight coding agent that runs in your terminal" target="_blank"><img src="https://img.shields.io/github/stars/openai/codex?style=social" alt="GitHub"></a>
+<a href="https://github.com/openai/codex" title="Coding agent that runs in your terminal" target="_blank">codex</a>&nbsp;<a href="https://github.com/openai/codex" title="Coding agent that runs in your terminal" target="_blank"><img src="https://img.shields.io/github/stars/openai/codex?style=social" alt="GitHub"></a>
 </li>
 <li>
 <a href="https://github.com/epfl-si/wp-controller" title="null" target="_blank">wp-controller</a>&nbsp;<a href="https://github.com/epfl-si/wp-controller" title="null" target="_blank"><img src="https://img.shields.io/github/stars/epfl-si/wp-controller?style=social" alt="GitHub"></a>
@@ -208,7 +208,7 @@ pushes quay-its.epfl.ch/svc1755/sync:2.2.1.</pre>
 <tr>
 <td colspan="2" align="right">
 <img width="900" height="1" />
-<small>⏰ Updated on Tue, 15 Dec 2026 10:58:21 GMT</small>
+<small>⏰ Updated on Wed, 16 Dec 2026 06:46:37 GMT</small>
 </td>
 </tr>
 </tfoot>
