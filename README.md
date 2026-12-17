@@ -103,82 +103,102 @@
 </tr>
 <tr>
         <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-fsd/fsd.team/commits/8f207236805d1f774772517cf82af2096085ddc2" title="2026-12-16T16:26:28.000+01:00" target="_blank">8f207236</a><a href="https://github.com/epfl-fsd">@epfl-fsd</a><a href="https://github.com/epfl-fsd/fsd.team" title="null">/fsd.team</a></strong></div>
-          <pre>[add] social.fsd.team to add the PTR record</pre>
-        </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/d6ae4978976198ebcc12ba531bd8cb465db07497" title="2026-12-16T08:56:49.000+01:00" target="_blank">d6ae4978</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[bump] to version v4.7.9</pre>
-        </td>
-        </tr><tr>
-        <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/ecbaa6cba7fb5931bcb8d17b8d490484a7fbc3e2" title="2026-12-16T08:53:37.000+01:00" target="_blank">ecbaa6cb</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[fix] epfl_si/traefik
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/dbb8b124b8e1ed408405cf1c1767e2bac58cdc78" title="2026-12-17T07:31:26.000+01:00" target="_blank">dbb8b124</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[fix] Query the database schema in dry runs
 
-There's no default for external port.</pre>
+Ansible skipped this read-only task with --check, so the next one
+failed on a missing result. Also use the new name of the test host,
+social-test.fsd.team, in the example of the streaming test.</pre>
         </td>
         </tr><tr>
         <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/0fc0eb6f442b956f0d3ebbed2abb2b1aedc93bb0" title="2026-12-16T08:52:54.000+01:00" target="_blank">0fc0eb6f</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[feature] Update Ansible
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/dd8653002a7f8f25d01545ed613b902a0b869560" title="2026-12-17T07:31:26.000+01:00" target="_blank">dd865300</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[fix] Do not forward the SSH agent
 
-And made some adjustement in some var for it.</pre>
+Anyone with root on a host could use the keys of the person who
+deploys. No task needs the agent.
+
+Reported by the ITSEC audit of 2026-12-17.</pre>
         </td>
         </tr><tr>
         <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-fsd/fsd.team/commits/28b706b23d82a72058e999fba27304ba8230c32b" title="2026-12-14T17:26:23.000+01:00" target="_blank">28b706b2</a><a href="https://github.com/epfl-fsd">@epfl-fsd</a><a href="https://github.com/epfl-fsd/fsd.team" title="null">/fsd.team</a></strong></div>
-          <pre>[add] DNS entry for social-test</pre>
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/cee2cf056097ef7150d3c672d614fc00d68a53ad" title="2026-12-17T07:31:25.000+01:00" target="_blank">cee2cf05</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[fix] Publish container ports on localhost only
+
+Prometheus, Alertmanager, web and streaming listened on all interfaces,
+which bypassed the TLS and basic auth of Traefik: only the firewall of
+the cloud blocked them. Traefik reaches them on the Docker network.
+
+Reported by the ITSEC audit of 2026-12-17.</pre>
         </td>
         </tr><tr>
         <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-fsd/fsd.team/commits/6c567d1617bf91a803efa4e7272fc65fd293c7cb" title="2026-12-14T17:25:52.000+01:00" target="_blank">6c567d16</a><a href="https://github.com/epfl-fsd">@epfl-fsd</a><a href="https://github.com/epfl-fsd/fsd.team" title="null">/fsd.team</a></strong></div>
-          <pre>[update] Ansible version to 14.6</pre>
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/e0fd0e81404a9193323c7f9d2bde4ab1730ede87" title="2026-12-17T06:32:28.000+01:00" target="_blank">e0fd0e81</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[doc] Describe the disks of the new host
+
+The README showed the volumes of the old host. Also explain how to
+extend a volume, what to create by hand on a new VM, and how to move
+the data to it.</pre>
         </td>
         </tr><tr>
         <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/29b21f44a7b1114e3260844749963bbd7a4960a5" title="2026-12-11T00:27:31.000+01:00" target="_blank">29b21f44</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/4991edde6805d672cebc446e20a7cdb528950c2f" title="2026-12-17T06:30:58.000+01:00" target="_blank">4991edde</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[feature] Add the EPFL colours for Mastodon 5
+
+Replace the Bird UI theme, made for v4 and hard to maintain. Only
+recolour the default palette, from which Mastodon 5 derives its light,
+dark and high contrast colours. Paste it in the custom CSS setting.</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/7acfb7d77c804b8dcade03b6b6e500a16d8b098f" title="2026-12-17T06:30:58.000+01:00" target="_blank">7acfb7d7</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
           <pre>[doc] Announcements
 
-Add v4.7.7 (Dec 2) and v4.7.8 (Dec 11) upgrade announcements.</pre>
+Add the move to the new server and the upgrade to v5.0.2.</pre>
         </td>
         </tr><tr>
         <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/be3761d41c69c837c7686532597c6d9df97e6b48" title="2026-12-10T23:52:42.000+01:00" target="_blank">be3761d4</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
-          <pre>[bump] To version v4.7.8
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/6ff058e2a4f4d70837a181be8d74e094ec5f2e01" title="2026-12-17T06:30:57.000+01:00" target="_blank">6ff058e2</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[feature] Move production to the new host
 
-Fixes open redirect (GHSA-38fc-4fgh-83hr) and quote policy
-permission bug. Docker upgrade needs only a restart.
-
-https://github.com/mastodon/mastodon/releases/tag/v4.7.8</pre>
+social.epfl.ch runs on 86.119.68.119 since 2026-12-17. The old host,
+86.119.31.242, keeps its data, but its app must stay stopped.</pre>
         </td>
         </tr><tr>
         <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/runner-as-a-service/commits/05b659bfb468bf3a441df13b9312a28f394915ec" title="2026-12-08T12:31:41.000+01:00" target="_blank">05b659bf</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/runner-as-a-service" title="null">/runner-as-a-service</a></strong></div>
-          <pre>[doc] Document the monitoring and the NOC changes
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/5853ad46f1b09cb80b0ad2424c0135c9e20b77d1" title="2026-12-17T06:30:57.000+01:00" target="_blank">5853ad46</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[feature] Configure unattended security updates
 
-ops/noc/README.md lists what external-noc needs to receive the
-metrics: the remote write receiver, a user for the VM, and the RaaS
-dashboard of Grafana (ops/noc/RaaS.json). The READMEs document the noc
-key of secrets.yml.</pre>
+The role installed the package but relied on the defaults of Ubuntu.
+Enable the daily updates explicitly. Reboots stay manual, and Docker is
+not included because its update restarts all containers.</pre>
         </td>
         </tr><tr>
         <td colspan="2">
-          <div><strong><a href="https://api.github.com/repos/epfl-si/runner-as-a-service/commits/b02f312d501f3d6f456bc6ee68b4c8c9fec477fc" title="2026-12-08T12:31:40.000+01:00" target="_blank">b02f312d</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/runner-as-a-service" title="null">/runner-as-a-service</a></strong></div>
-          <pre>[feature] Push the metrics of the VM to the NOC
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/b7b36086d22101957e22360c01f6bf019165e8e2" title="2026-12-17T06:30:56.000+01:00" target="_blank">b7b36086</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[fix] Route live updates to the streaming server
 
-The NOC cannot reach the VM, which is on a private network. A
-Prometheus agent scrapes node-exporter, gitlab-runner and a count of
-the runners on the loopback of the VM, then pushes them to the NOC
-Prometheus by remote write, with basic auth.
+Traefik sent /api/v1/streaming to the web container, which redirected
+it to itself: no browser could open a live connection, and posts only
+appeared at the next refresh. Send this path to mastodon-streaming.
 
-On only when secrets.yml has noc.url, with its username and password.</pre>
+Test: bun test tests/streaming.test.ts</pre>
+        </td>
+        </tr><tr>
+        <td colspan="2">
+          <div><strong><a href="https://api.github.com/repos/epfl-si/mastodon.ops/commits/a7c152f0c1e168da65a7b28c55f4dce9db8e32c4" title="2026-12-17T05:10:31.000+01:00" target="_blank">a7c152f0</a><a href="https://github.com/epfl-si">@epfl-si</a><a href="https://github.com/epfl-si/mastodon.ops" title="Mastodon server of EPFL">/mastodon.ops</a></strong></div>
+          <pre>[fix] Deploy on an empty database
+
+Mastodon refuses to skip the post-deployment migrations on a schema
+older than 4.3, which includes an empty database: the deployment of a
+new host failed. Run the pre-deployment migrations only if a schema
+exists; configure.yml creates the whole schema otherwise.</pre>
         </td>
         </tr><tfoot>
 <tr>
 <td colspan="2" align="right">
 <img width="900" height="1" />
-<small>⏰ Updated on Wed, 16 Dec 2026 21:54:54 GMT</small>
+<small>⏰ Updated on Thu, 17 Dec 2026 18:37:34 GMT</small>
 </td>
 </tr>
 </tfoot>
