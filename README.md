@@ -32,39 +32,8 @@
 <td valign="top">
 <ul>
 <li>
-<a href="https://github.com/social-web-foundation/tags.pub" title="Global hashtag server" target="_blank">tags.pub</a>&nbsp;<a href="https://github.com/social-web-foundation/tags.pub" title="Global hashtag server" target="_blank"><img src="https://img.shields.io/github/stars/social-web-foundation/tags.pub?style=social" alt="GitHub"></a>
+<a href="https://github.com/rune-rs/rune" title="An embeddable dynamic programming language for Rust." target="_blank">rune</a>&nbsp;<a href="https://github.com/rune-rs/rune" title="An embeddable dynamic programming language for Rust." target="_blank"><img src="https://img.shields.io/github/stars/rune-rs/rune?style=social" alt="GitHub"></a>
 </li>
-<li>
-<a href="https://github.com/project-robius/robrix" title="Robrix: a powerful multi-platform Matrix chat client written in Rust, using the Makepad UI toolkit and Robius platform abstractions" target="_blank">robrix</a>&nbsp;<a href="https://github.com/project-robius/robrix" title="Robrix: a powerful multi-platform Matrix chat client written in Rust, using the Makepad UI toolkit and Robius platform abstractions" target="_blank"><img src="https://img.shields.io/github/stars/project-robius/robrix?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/HolyArrs/HolyArrs" title="One self-hosted app for your shows, movies and music." target="_blank">HolyArrs</a>&nbsp;<a href="https://github.com/HolyArrs/HolyArrs" title="One self-hosted app for your shows, movies and music." target="_blank"><img src="https://img.shields.io/github/stars/HolyArrs/HolyArrs?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/affaan-m/ECC" title="The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond." target="_blank">ECC</a>&nbsp;<a href="https://github.com/affaan-m/ECC" title="The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond." target="_blank"><img src="https://img.shields.io/github/stars/affaan-m/ECC?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/TecharoHQ/anubis" title="Weighs the soul of incoming HTTP requests to stop AI crawlers" target="_blank">anubis</a>&nbsp;<a href="https://github.com/TecharoHQ/anubis" title="Weighs the soul of incoming HTTP requests to stop AI crawlers" target="_blank"><img src="https://img.shields.io/github/stars/TecharoHQ/anubis?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/storytold/pdfcraft" title="PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust" target="_blank">pdfcraft</a>&nbsp;<a href="https://github.com/storytold/pdfcraft" title="PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust" target="_blank"><img src="https://img.shields.io/github/stars/storytold/pdfcraft?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/JustVugg/colibri" title="A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own." target="_blank">colibri</a>&nbsp;<a href="https://github.com/JustVugg/colibri" title="A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own." target="_blank"><img src="https://img.shields.io/github/stars/JustVugg/colibri?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/bradAGI/awesome-cli-coding-agents" title="Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. " target="_blank">awesome-cli-coding-agents</a>&nbsp;<a href="https://github.com/bradAGI/awesome-cli-coding-agents" title="Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. " target="_blank"><img src="https://img.shields.io/github/stars/bradAGI/awesome-cli-coding-agents?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/anthropics/skills" title="Public repository for Agent Skills" target="_blank">skills</a>&nbsp;<a href="https://github.com/anthropics/skills" title="Public repository for Agent Skills" target="_blank"><img src="https://img.shields.io/github/stars/anthropics/skills?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/chattocorp/chatto" title="A fully-featured team and group chat application that you can easily selfhost." target="_blank">chatto</a>&nbsp;<a href="https://github.com/chattocorp/chatto" title="A fully-featured team and group chat application that you can easily selfhost." target="_blank"><img src="https://img.shields.io/github/stars/chattocorp/chatto?style=social" alt="GitHub"></a>
-</li>
-</ul>
-<img width="450" height="1" /></td>
-<td valign="top">
-<ul>
 <li>
 <a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank">asd-ste100-skill</a>&nbsp;<a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank"><img src="https://img.shields.io/github/stars/danyuchn/asd-ste100-skill?style=social" alt="GitHub"></a>
 </li>
@@ -92,8 +61,39 @@
 <li>
 <a href="https://github.com/openai/codex" title="Coding agent that runs in your terminal" target="_blank">codex</a>&nbsp;<a href="https://github.com/openai/codex" title="Coding agent that runs in your terminal" target="_blank"><img src="https://img.shields.io/github/stars/openai/codex?style=social" alt="GitHub"></a>
 </li>
+</ul>
+<img width="450" height="1" /></td>
+<td valign="top">
+<ul>
 <li>
-<a href="https://github.com/epfl-si/wp-controller" title="null" target="_blank">wp-controller</a>&nbsp;<a href="https://github.com/epfl-si/wp-controller" title="null" target="_blank"><img src="https://img.shields.io/github/stars/epfl-si/wp-controller?style=social" alt="GitHub"></a>
+<a href="https://github.com/social-web-foundation/tags.pub" title="Global hashtag server" target="_blank">tags.pub</a>&nbsp;<a href="https://github.com/social-web-foundation/tags.pub" title="Global hashtag server" target="_blank"><img src="https://img.shields.io/github/stars/social-web-foundation/tags.pub?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/project-robius/robrix" title="Robrix: a powerful multi-platform Matrix chat client written in Rust, using the Makepad UI toolkit and Robius platform abstractions" target="_blank">robrix</a>&nbsp;<a href="https://github.com/project-robius/robrix" title="Robrix: a powerful multi-platform Matrix chat client written in Rust, using the Makepad UI toolkit and Robius platform abstractions" target="_blank"><img src="https://img.shields.io/github/stars/project-robius/robrix?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/HolyArrs/HolyArrs" title="One self-hosted app replaces your entire media stack: shows, movies, music, subtitles, requests and downloads in one container." target="_blank">HolyArrs</a>&nbsp;<a href="https://github.com/HolyArrs/HolyArrs" title="One self-hosted app replaces your entire media stack: shows, movies, music, subtitles, requests and downloads in one container." target="_blank"><img src="https://img.shields.io/github/stars/HolyArrs/HolyArrs?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/affaan-m/ECC" title="The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond." target="_blank">ECC</a>&nbsp;<a href="https://github.com/affaan-m/ECC" title="The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond." target="_blank"><img src="https://img.shields.io/github/stars/affaan-m/ECC?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/TecharoHQ/anubis" title="Weighs the soul of incoming HTTP requests to stop AI crawlers" target="_blank">anubis</a>&nbsp;<a href="https://github.com/TecharoHQ/anubis" title="Weighs the soul of incoming HTTP requests to stop AI crawlers" target="_blank"><img src="https://img.shields.io/github/stars/TecharoHQ/anubis?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/storytold/pdfcraft" title="PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust" target="_blank">pdfcraft</a>&nbsp;<a href="https://github.com/storytold/pdfcraft" title="PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust" target="_blank"><img src="https://img.shields.io/github/stars/storytold/pdfcraft?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/JustVugg/colibri" title="A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own." target="_blank">colibri</a>&nbsp;<a href="https://github.com/JustVugg/colibri" title="A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own." target="_blank"><img src="https://img.shields.io/github/stars/JustVugg/colibri?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/bradAGI/awesome-cli-coding-agents" title="Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. " target="_blank">awesome-cli-coding-agents</a>&nbsp;<a href="https://github.com/bradAGI/awesome-cli-coding-agents" title="Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. " target="_blank"><img src="https://img.shields.io/github/stars/bradAGI/awesome-cli-coding-agents?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/anthropics/skills" title="Public repository for Agent Skills" target="_blank">skills</a>&nbsp;<a href="https://github.com/anthropics/skills" title="Public repository for Agent Skills" target="_blank"><img src="https://img.shields.io/github/stars/anthropics/skills?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/chattocorp/chatto" title="A fully-featured team and group chat application that you can easily selfhost." target="_blank">chatto</a>&nbsp;<a href="https://github.com/chattocorp/chatto" title="A fully-featured team and group chat application that you can easily selfhost." target="_blank"><img src="https://img.shields.io/github/stars/chattocorp/chatto?style=social" alt="GitHub"></a>
 </li>
 </ul>
 <img width="450" height="1" /></td>
@@ -198,7 +198,7 @@ exists; configure.yml creates the whole schema otherwise.</pre>
 <tr>
 <td colspan="2" align="right">
 <img width="900" height="1" />
-<small>⏰ Updated on Thu, 17 Dec 2026 18:37:34 GMT</small>
+<small>⏰ Updated on Fri, 18 Dec 2026 18:21:44 GMT</small>
 </td>
 </tr>
 </tfoot>
