@@ -32,6 +32,43 @@
 <td valign="top">
 <ul>
 <li>
+<a href="https://github.com/cloudflare/security-audit-skill" title="A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings" target="_blank">security-audit-skill</a>&nbsp;<a href="https://github.com/cloudflare/security-audit-skill" title="A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings" target="_blank"><img src="https://img.shields.io/github/stars/cloudflare/security-audit-skill?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/google/elephant-goldfish-model" title="Open-source plugin for designing and reviewing software with agents" target="_blank">elephant-goldfish-model</a>&nbsp;<a href="https://github.com/google/elephant-goldfish-model" title="Open-source plugin for designing and reviewing software with agents" target="_blank"><img src="https://img.shields.io/github/stars/google/elephant-goldfish-model?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/rune-rs/rune" title="An embeddable dynamic programming language for Rust." target="_blank">rune</a>&nbsp;<a href="https://github.com/rune-rs/rune" title="An embeddable dynamic programming language for Rust." target="_blank"><img src="https://img.shields.io/github/stars/rune-rs/rune?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank">asd-ste100-skill</a>&nbsp;<a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank"><img src="https://img.shields.io/github/stars/danyuchn/asd-ste100-skill?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/mattpocock/skills" title="Skills for Real Engineers. Straight from my .agents directory." target="_blank">skills</a>&nbsp;<a href="https://github.com/mattpocock/skills" title="Skills for Real Engineers. Straight from my .agents directory." target="_blank"><img src="https://img.shields.io/github/stars/mattpocock/skills?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/addyosmani/agent-skills" title="Production-grade engineering skills for AI coding agents." target="_blank">agent-skills</a>&nbsp;<a href="https://github.com/addyosmani/agent-skills" title="Production-grade engineering skills for AI coding agents." target="_blank"><img src="https://img.shields.io/github/stars/addyosmani/agent-skills?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/tinyhumansai/openscion" title="OpenScion is an open-source, server-centric source control system for very large monorepos where most clients are AI agents and CI jobs rather than people on laptops. Based on Anthropic's Scion" target="_blank">openscion</a>&nbsp;<a href="https://github.com/tinyhumansai/openscion" title="OpenScion is an open-source, server-centric source control system for very large monorepos where most clients are AI agents and CI jobs rather than people on laptops. Based on Anthropic's Scion" target="_blank"><img src="https://img.shields.io/github/stars/tinyhumansai/openscion?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/shaongitbd/doory" title="Open source canva alternative" target="_blank">doory</a>&nbsp;<a href="https://github.com/shaongitbd/doory" title="Open source canva alternative" target="_blank"><img src="https://img.shields.io/github/stars/shaongitbd/doory?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/storytold/photocraft" title="PhotoCraft: An open-source photo editor written from scratch in pure Rust" target="_blank">photocraft</a>&nbsp;<a href="https://github.com/storytold/photocraft" title="PhotoCraft: An open-source photo editor written from scratch in pure Rust" target="_blank"><img src="https://img.shields.io/github/stars/storytold/photocraft?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/troychaplin/block-finder" title="Adds a dashboard that select list of active Gutenberg blocks on a site and returns a list of pages, post and other post types where that block is being used." target="_blank">block-finder</a>&nbsp;<a href="https://github.com/troychaplin/block-finder" title="Adds a dashboard that select list of active Gutenberg blocks on a site and returns a list of pages, post and other post types where that block is being used." target="_blank"><img src="https://img.shields.io/github/stars/troychaplin/block-finder?style=social" alt="GitHub"></a>
+</li>
+</ul>
+<img width="450" height="1" /></td>
+<td valign="top">
+<ul>
+<li>
+<a href="https://github.com/obsidianmd/obsidian-skills" title="Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas." target="_blank">obsidian-skills</a>&nbsp;<a href="https://github.com/obsidianmd/obsidian-skills" title="Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas." target="_blank"><img src="https://img.shields.io/github/stars/obsidianmd/obsidian-skills?style=social" alt="GitHub"></a>
+</li>
+<li>
 <a href="https://github.com/the-shop/mitnc" title="MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC" target="_blank">mitnc</a>&nbsp;<a href="https://github.com/the-shop/mitnc" title="MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC" target="_blank"><img src="https://img.shields.io/github/stars/the-shop/mitnc?style=social" alt="GitHub"></a>
 </li>
 <li>
@@ -57,43 +94,6 @@
 </li>
 <li>
 <a href="https://github.com/bradAGI/awesome-cli-coding-agents" title="Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. " target="_blank">awesome-cli-coding-agents</a>&nbsp;<a href="https://github.com/bradAGI/awesome-cli-coding-agents" title="Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. " target="_blank"><img src="https://img.shields.io/github/stars/bradAGI/awesome-cli-coding-agents?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/anthropics/skills" title="Public repository for Agent Skills" target="_blank">skills</a>&nbsp;<a href="https://github.com/anthropics/skills" title="Public repository for Agent Skills" target="_blank"><img src="https://img.shields.io/github/stars/anthropics/skills?style=social" alt="GitHub"></a>
-</li>
-</ul>
-<img width="450" height="1" /></td>
-<td valign="top">
-<ul>
-<li>
-<a href="https://github.com/rune-rs/rune" title="An embeddable dynamic programming language for Rust." target="_blank">rune</a>&nbsp;<a href="https://github.com/rune-rs/rune" title="An embeddable dynamic programming language for Rust." target="_blank"><img src="https://img.shields.io/github/stars/rune-rs/rune?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank">asd-ste100-skill</a>&nbsp;<a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank"><img src="https://img.shields.io/github/stars/danyuchn/asd-ste100-skill?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/mattpocock/skills" title="Skills for Real Engineers. Straight from my .agents directory." target="_blank">skills</a>&nbsp;<a href="https://github.com/mattpocock/skills" title="Skills for Real Engineers. Straight from my .agents directory." target="_blank"><img src="https://img.shields.io/github/stars/mattpocock/skills?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/addyosmani/agent-skills" title="Production-grade engineering skills for AI coding agents." target="_blank">agent-skills</a>&nbsp;<a href="https://github.com/addyosmani/agent-skills" title="Production-grade engineering skills for AI coding agents." target="_blank"><img src="https://img.shields.io/github/stars/addyosmani/agent-skills?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/tinyhumansai/openscion" title="OpenScion is an open-source, server-centric source control system for very large monorepos where most clients are AI agents and CI jobs rather than people on laptops. Based on Anthropic's Scion" target="_blank">openscion</a>&nbsp;<a href="https://github.com/tinyhumansai/openscion" title="OpenScion is an open-source, server-centric source control system for very large monorepos where most clients are AI agents and CI jobs rather than people on laptops. Based on Anthropic's Scion" target="_blank"><img src="https://img.shields.io/github/stars/tinyhumansai/openscion?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/shaongitbd/doory" title="Open source canva alternative" target="_blank">doory</a>&nbsp;<a href="https://github.com/shaongitbd/doory" title="Open source canva alternative" target="_blank"><img src="https://img.shields.io/github/stars/shaongitbd/doory?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/storytold/photocraft" title="PhotoCraft: An open-source photo editor written from scratch in pure Rust" target="_blank">photocraft</a>&nbsp;<a href="https://github.com/storytold/photocraft" title="PhotoCraft: An open-source photo editor written from scratch in pure Rust" target="_blank"><img src="https://img.shields.io/github/stars/storytold/photocraft?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/troychaplin/block-finder" title="Adds a dashboard that select list of active Gutenberg blocks on a site and returns a list of pages, post and other post types where that block is being used." target="_blank">block-finder</a>&nbsp;<a href="https://github.com/troychaplin/block-finder" title="Adds a dashboard that select list of active Gutenberg blocks on a site and returns a list of pages, post and other post types where that block is being used." target="_blank"><img src="https://img.shields.io/github/stars/troychaplin/block-finder?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/K-Dense-AI/scientific-agent-skills" title="Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard." target="_blank">scientific-agent-skills</a>&nbsp;<a href="https://github.com/K-Dense-AI/scientific-agent-skills" title="Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard." target="_blank"><img src="https://img.shields.io/github/stars/K-Dense-AI/scientific-agent-skills?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/openai/codex" title="Coding agent that runs in your terminal" target="_blank">codex</a>&nbsp;<a href="https://github.com/openai/codex" title="Coding agent that runs in your terminal" target="_blank"><img src="https://img.shields.io/github/stars/openai/codex?style=social" alt="GitHub"></a>
 </li>
 </ul>
 <img width="450" height="1" /></td>
@@ -177,7 +177,7 @@ social-test.fsd.team, in the example of the streaming test.</pre>
 <tr>
 <td colspan="2" align="right">
 <img width="900" height="1" />
-<small>⏰ Updated on Mon, 21 Dec 2026 21:49:54 GMT</small>
+<small>⏰ Updated on Tue, 22 Dec 2026 20:00:13 GMT</small>
 </td>
 </tr>
 </tfoot>
