@@ -38,7 +38,7 @@
 <a href="https://github.com/obsidianmd/obsidian-skills" title="Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas." target="_blank">obsidian-skills</a>&nbsp;<a href="https://github.com/obsidianmd/obsidian-skills" title="Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas." target="_blank"><img src="https://img.shields.io/github/stars/obsidianmd/obsidian-skills?style=social" alt="GitHub"></a>
 </li>
 <li>
-<a href="https://github.com/the-shop/mitnc" title="MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC" target="_blank">mitnc</a>&nbsp;<a href="https://github.com/the-shop/mitnc" title="MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC" target="_blank"><img src="https://img.shields.io/github/stars/the-shop/mitnc?style=social" alt="GitHub"></a>
+<a href="https://github.com/the-shop/mitnc" title="MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating" target="_blank">mitnc</a>&nbsp;<a href="https://github.com/the-shop/mitnc" title="MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating" target="_blank"><img src="https://img.shields.io/github/stars/the-shop/mitnc?style=social" alt="GitHub"></a>
 </li>
 <li>
 <a href="https://github.com/social-web-foundation/tags.pub" title="Global hashtag server" target="_blank">tags.pub</a>&nbsp;<a href="https://github.com/social-web-foundation/tags.pub" title="Global hashtag server" target="_blank"><img src="https://img.shields.io/github/stars/social-web-foundation/tags.pub?style=social" alt="GitHub"></a>
@@ -177,7 +177,7 @@ social-test.fsd.team, in the example of the streaming test.</pre>
 <tr>
 <td colspan="2" align="right">
 <img width="900" height="1" />
-<small>⏰ Updated on Fri, 25 Dec 2026 19:26:55 GMT</small>
+<small>⏰ Updated on Mon, 28 Dec 2026 23:30:09 GMT</small>
 </td>
 </tr>
 </tfoot>
