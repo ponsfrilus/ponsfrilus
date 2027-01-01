@@ -8,7 +8,7 @@
   </h3>
   <p align="center">
     Hello world! I'm a full stack engineer working <a href="https://github.com/epfl-si">@epfl-si</a> in Lausanne, Switzerland.
-    <br />Apparently, I'm hanging around on GitHub since 16 years and 11 months.
+    <br />Apparently, I'm hanging around on GitHub since 17 years and 0 months.
     <br />You can reach me on mastodon <a href="https://mastodon.social/@ponsfrilus" rel="me">@mastodon.social@ponsfrilus</a> or <a href="http://linkedin.com/in/nicolasborboen">LinkedIn</a>.
     <br />I'm also a teacher, a bots breeder, a happy husband and father of 2.
   </p>
@@ -29,6 +29,40 @@
 <td colspan="2" align="center"><h4>My last starred repos</h4></td>
 </tr>
 <tr>
+<td valign="top">
+<ul>
+<li>
+<a href="https://github.com/danieldaeschle/rusty-teams" title="A fast, native Microsoft Teams chat client." target="_blank">rusty-teams</a>&nbsp;<a href="https://github.com/danieldaeschle/rusty-teams" title="A fast, native Microsoft Teams chat client." target="_blank"><img src="https://img.shields.io/github/stars/danieldaeschle/rusty-teams?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/cloudflare/security-audit-skill" title="A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings" target="_blank">security-audit-skill</a>&nbsp;<a href="https://github.com/cloudflare/security-audit-skill" title="A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings" target="_blank"><img src="https://img.shields.io/github/stars/cloudflare/security-audit-skill?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/google/elephant-goldfish-model" title="Open-source plugin for designing and reviewing software with agents" target="_blank">elephant-goldfish-model</a>&nbsp;<a href="https://github.com/google/elephant-goldfish-model" title="Open-source plugin for designing and reviewing software with agents" target="_blank"><img src="https://img.shields.io/github/stars/google/elephant-goldfish-model?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/rune-rs/rune" title="An embeddable dynamic programming language for Rust." target="_blank">rune</a>&nbsp;<a href="https://github.com/rune-rs/rune" title="An embeddable dynamic programming language for Rust." target="_blank"><img src="https://img.shields.io/github/stars/rune-rs/rune?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank">asd-ste100-skill</a>&nbsp;<a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank"><img src="https://img.shields.io/github/stars/danyuchn/asd-ste100-skill?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/mattpocock/skills" title="Skills for Real Engineers. Straight from my .agents directory." target="_blank">skills</a>&nbsp;<a href="https://github.com/mattpocock/skills" title="Skills for Real Engineers. Straight from my .agents directory." target="_blank"><img src="https://img.shields.io/github/stars/mattpocock/skills?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/addyosmani/agent-skills" title="Production-grade engineering skills for AI coding agents." target="_blank">agent-skills</a>&nbsp;<a href="https://github.com/addyosmani/agent-skills" title="Production-grade engineering skills for AI coding agents." target="_blank"><img src="https://img.shields.io/github/stars/addyosmani/agent-skills?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/tinyhumansai/openscion" title="OpenScion is an open-source, server-centric source control system for very large monorepos where most clients are AI agents and CI jobs rather than people on laptops. Based on Anthropic's Scion" target="_blank">openscion</a>&nbsp;<a href="https://github.com/tinyhumansai/openscion" title="OpenScion is an open-source, server-centric source control system for very large monorepos where most clients are AI agents and CI jobs rather than people on laptops. Based on Anthropic's Scion" target="_blank"><img src="https://img.shields.io/github/stars/tinyhumansai/openscion?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/shaongitbd/doory" title="Open source canva alternative" target="_blank">doory</a>&nbsp;<a href="https://github.com/shaongitbd/doory" title="Open source canva alternative" target="_blank"><img src="https://img.shields.io/github/stars/shaongitbd/doory?style=social" alt="GitHub"></a>
+</li>
+<li>
+<a href="https://github.com/storytold/photocraft" title="PhotoCraft: An open-source photo editor written from scratch in pure Rust" target="_blank">photocraft</a>&nbsp;<a href="https://github.com/storytold/photocraft" title="PhotoCraft: An open-source photo editor written from scratch in pure Rust" target="_blank"><img src="https://img.shields.io/github/stars/storytold/photocraft?style=social" alt="GitHub"></a>
+</li>
+</ul>
+<img width="450" height="1" /></td>
 <td valign="top">
 <ul>
 <li>
@@ -60,40 +94,6 @@
 </li>
 <li>
 <a href="https://github.com/JustVugg/colibri" title="A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own." target="_blank">colibri</a>&nbsp;<a href="https://github.com/JustVugg/colibri" title="A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own." target="_blank"><img src="https://img.shields.io/github/stars/JustVugg/colibri?style=social" alt="GitHub"></a>
-</li>
-</ul>
-<img width="450" height="1" /></td>
-<td valign="top">
-<ul>
-<li>
-<a href="https://github.com/cloudflare/security-audit-skill" title="A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings" target="_blank">security-audit-skill</a>&nbsp;<a href="https://github.com/cloudflare/security-audit-skill" title="A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings" target="_blank"><img src="https://img.shields.io/github/stars/cloudflare/security-audit-skill?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/google/elephant-goldfish-model" title="Open-source plugin for designing and reviewing software with agents" target="_blank">elephant-goldfish-model</a>&nbsp;<a href="https://github.com/google/elephant-goldfish-model" title="Open-source plugin for designing and reviewing software with agents" target="_blank"><img src="https://img.shields.io/github/stars/google/elephant-goldfish-model?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/rune-rs/rune" title="An embeddable dynamic programming language for Rust." target="_blank">rune</a>&nbsp;<a href="https://github.com/rune-rs/rune" title="An embeddable dynamic programming language for Rust." target="_blank"><img src="https://img.shields.io/github/stars/rune-rs/rune?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank">asd-ste100-skill</a>&nbsp;<a href="https://github.com/danyuchn/asd-ste100-skill" title="ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English." target="_blank"><img src="https://img.shields.io/github/stars/danyuchn/asd-ste100-skill?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/mattpocock/skills" title="Skills for Real Engineers. Straight from my .agents directory." target="_blank">skills</a>&nbsp;<a href="https://github.com/mattpocock/skills" title="Skills for Real Engineers. Straight from my .agents directory." target="_blank"><img src="https://img.shields.io/github/stars/mattpocock/skills?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/addyosmani/agent-skills" title="Production-grade engineering skills for AI coding agents." target="_blank">agent-skills</a>&nbsp;<a href="https://github.com/addyosmani/agent-skills" title="Production-grade engineering skills for AI coding agents." target="_blank"><img src="https://img.shields.io/github/stars/addyosmani/agent-skills?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/tinyhumansai/openscion" title="OpenScion is an open-source, server-centric source control system for very large monorepos where most clients are AI agents and CI jobs rather than people on laptops. Based on Anthropic's Scion" target="_blank">openscion</a>&nbsp;<a href="https://github.com/tinyhumansai/openscion" title="OpenScion is an open-source, server-centric source control system for very large monorepos where most clients are AI agents and CI jobs rather than people on laptops. Based on Anthropic's Scion" target="_blank"><img src="https://img.shields.io/github/stars/tinyhumansai/openscion?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/shaongitbd/doory" title="Open source canva alternative" target="_blank">doory</a>&nbsp;<a href="https://github.com/shaongitbd/doory" title="Open source canva alternative" target="_blank"><img src="https://img.shields.io/github/stars/shaongitbd/doory?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/storytold/photocraft" title="PhotoCraft: An open-source photo editor written from scratch in pure Rust" target="_blank">photocraft</a>&nbsp;<a href="https://github.com/storytold/photocraft" title="PhotoCraft: An open-source photo editor written from scratch in pure Rust" target="_blank"><img src="https://img.shields.io/github/stars/storytold/photocraft?style=social" alt="GitHub"></a>
-</li>
-<li>
-<a href="https://github.com/troychaplin/block-finder" title="Adds a dashboard that select list of active Gutenberg blocks on a site and returns a list of pages, post and other post types where that block is being used." target="_blank">block-finder</a>&nbsp;<a href="https://github.com/troychaplin/block-finder" title="Adds a dashboard that select list of active Gutenberg blocks on a site and returns a list of pages, post and other post types where that block is being used." target="_blank"><img src="https://img.shields.io/github/stars/troychaplin/block-finder?style=social" alt="GitHub"></a>
 </li>
 </ul>
 <img width="450" height="1" /></td>
@@ -177,7 +177,7 @@ social-test.fsd.team, in the example of the streaming test.</pre>
 <tr>
 <td colspan="2" align="right">
 <img width="900" height="1" />
-<small>⏰ Updated on Thu, 31 Dec 2026 20:40:37 GMT</small>
+<small>⏰ Updated on Fri, 01 Jan 2027 20:59:35 GMT</small>
 </td>
 </tr>
 </tfoot>
